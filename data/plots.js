@@ -298,7 +298,7 @@ const PLOTS_GEOJSON = {
         contractPeriod: "25 سنة",
         area: 17871.55,
         buckletPrice: 2000.0,
-        activity: "الأنشطة الرياضية والترفيهية",
+        activity: "الأنشطة التعليمية",
         district: "حي اشبيلية",
         forusLink: "https://furas.momah.gov.sa/opportunity/01-26-013001-39003?type=Investment",
         advertiseDate: "16/12/2026",
